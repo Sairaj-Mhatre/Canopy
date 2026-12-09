@@ -1,0 +1,17 @@
+# Canopy runtime output - never commit real assessment data
+Discovery/
+*.xml
+Canopy.log
+*.log
+Canopy_Report_*.htm
+
+# Allow the curated, sanitized sample report
+!samples/
+!samples/Canopy_Sample_Report.htm
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+*.swp
+~$*
