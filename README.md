@@ -39,21 +39,6 @@ and consolidates every finding into a single, self-contained HTML report.
 
 ---
 
-## Recent Updates
-
-
-
-### v1.0 - July 2026
-
-- **Fixed:** Domain Details reporting on the *Domains* tab. Domain Controller count, Parent Domain, Child Domain, Domain Functional Level, and the Default Computer/User Containers now populate reliably for every domain instead of intermittently showing `0` or `Not collected`.
-- **Fixed:** The *Active Directory Trusts* subsection on the *Forest* tab now always renders. When a forest has no configured trusts, the report shows an explicit "No trusts configured" message instead of silently omitting the section.
-
-### v0.01 - April 2026
-
-- Initial internal release of Canopy.
-- Forest, Domain, Domain Controller, Security, Hardware/Software, Directory Structure and Policies, DHCP, and DNS reporting tabs.
-- Parallelized discovery jobs across all Domain Controllers in the forest.
-- Single self-contained HTML report output with a Metadata tab for execution context.
 
 <!--
   TEMPLATE - copy this block for your next entry:
