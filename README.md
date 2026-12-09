@@ -41,7 +41,7 @@ and consolidates every finding into a single, self-contained HTML report.
 
 ## Recent Updates
 
-> Newest entries first. Add a new entry each time a feature, fix, or new tool is added to the Canopy suite.
+
 
 ### v1.0 - July 2026
 
@@ -283,44 +283,6 @@ The HTML report is organized into navigation tabs:
 
 For the full field-by-field breakdown of every tab and subsection, see the [Canopy Tool Reference Document](docs/Canopy_Tool_Reference_Document_v1_0.docx).
 
----
-
-## Repository Layout
-
-```
-Canopy/
-|-- Canopy_Script.ps1                              Main assessment script
-|-- README.md
-|-- docs/
-|   |-- Canopy_Tool_Reference_Document_v1_0.docx   Full field-by-field reference
-|   `-- images/                                    README screenshots
-`-- samples/
-    `-- Canopy_Sample_Report.htm                   Example report (lab forest)
-```
-
----
-
-## Canopy Suite of Tools
-
-Canopy is intended to grow into a small suite of AD assessment tools. As new tools are added to this repository, list them here.
-
-| Tool | Description | Status |
-|---|---|---|
-| `Canopy_Script.ps1` | Forest, domain, and DC health and inventory assessment | Active |
-| _(add future tools here)_ | | Planned |
-
----
-
-## Contributing
-
-Internal contributions are welcome. Before submitting a change:
-
-- Test against a lab forest before running against production.
-- Update the [Recent Updates](#recent-updates) section with a dated entry.
-- If your change affects report fields, tabs, parameters, or requirements, update the [Tool Reference Document](docs/Canopy_Tool_Reference_Document_v1_0.docx) as well.
-- Never commit real assessment output. Reports, Discovery XML files, and logs are excluded by `.gitignore`; only sanitized samples belong in `samples/`.
-
----
 
 ## Authors
 
@@ -328,6 +290,3 @@ Internal contributions are welcome. Before submitting a change:
 
 ---
 
-## Classification
-
-Internal use only.
