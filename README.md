@@ -31,11 +31,8 @@ and consolidates every finding into a single, self-contained HTML report.
 - [Requirements](#requirements)
 - [Getting Started](#getting-started)
 - [Report Contents](#report-contents)
-- [Repository Layout](#repository-layout)
-- [Canopy Suite of Tools](#canopy-suite-of-tools)
-- [Contributing](#contributing)
 - [Authors](#authors)
-- [Classification](#classification)
+
 
 ---
 
